@@ -1,0 +1,47 @@
+name: Bug report
+description: Something does not work as it should
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Please remove passwords, keys and personal data from everything you paste here. Report security problems in private, through the Security tab.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See the error
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or log
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: For example Windows 11, Python 3.12, Node 22
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I looked for the same problem in the open and closed issues.
+          required: true
+        - label: This report has no passwords, keys or personal data in it.
+          required: true
